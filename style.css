@@ -1,0 +1,27 @@
+body{
+  background-image: url(img/cows-8114279_640.jpg);
+
+
+}
+button:hover{
+  background-color: blue;
+}
+h1{
+  color: azure;
+}
+p{
+  color:azure;
+}
+p::first-letter{
+  color: blue;
+}
+h2{
+  border: solid white 5px;
+}
+h2::before{
+  content: "*";
+  color: brown;
+  font-size: 1,2em;
+
+
+}
